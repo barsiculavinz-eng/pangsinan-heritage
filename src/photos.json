@@ -1,0 +1,202 @@
+{
+  "hero": {
+    "file": "assets/images/hero.webp",
+    "title": "HUNDRED ISLANDS IN ALAMINOS CITY.jpg",
+    "author": "MANUEL C.  ZACARIAS",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:HUNDRED_ISLANDS_IN_ALAMINOS_CITY.jpg",
+    "description": "The Hundred Islands National Park is the first national park and a protected area located in Alaminos, Pangasinan in the northern Philippines. The islands, totaling 124 at low tide and 123 at high tide, are scattered in the Lingayen Gulf covering an area of 16.76 square kilometers (6.47 sq mi). Only three of them have been developed for tourism: Governor Island, Quezon Island, and Children's Island.",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/5/5c/HUNDRED_ISLANDS_IN_ALAMINOS_CITY.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "panorama": {
+    "file": "assets/images/panorama.webp",
+    "title": "Philippines Hundred Islands.jpg",
+    "author": "EdseastresD600",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Philippines_Hundred_Islands.jpg",
+    "description": "The Hundred Islands is located in the province of Pangasinan, Philippines. The Alaminos City is probably the most popular tourist spot in Pangasinan. It is a group of approximately 123 islands and islets scattered over Lingayen Gulf, believed to be formed more than two million years ago. Only three of them have been developed for tourism: Governor Island, Quezon Island, and Children's Island.",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Philippines_Hundred_Islands.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "governor": {
+    "file": "assets/images/governor.webp",
+    "title": "Governors Island, Hundred Islands National Park Alaminos Pangasinan.jpg",
+    "author": "Elmer nev valenzuela",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Governors_Island,_Hundred_Islands_National_Park_Alaminos_Pangasinan.jpg",
+    "description": "Pinoy Big Brother House on Governors Island",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/2/27/Governors_Island%2C_Hundred_Islands_National_Park_Alaminos_Pangasinan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "quezon": {
+    "file": "assets/images/quezon.webp",
+    "title": "Quezon Island On Hundred Islands National Park, Alaminos, Pangasinan.jpg",
+    "author": "Elmer nev valenzuela",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Quezon_Island_On_Hundred_Islands_National_Park,_Alaminos,_Pangasinan.jpg",
+    "description": "The healing waters of the sea and the Hundred Island National Park",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Quezon_Island_On_Hundred_Islands_National_Park%2C_Alaminos%2C_Pangasinan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "cuenco": {
+    "file": "assets/images/cuenco.webp",
+    "title": "Cuenco (Pandi) Island.JPG",
+    "author": "Emir214 at Tagalog Wikipedia",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Cuenco_(Pandi)_Island.JPG",
+    "description": "Kuweba sa pulo ng Cuenco (Pandi) sa Hundred Islands National Park (aking ginawa)",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/5/57/Cuenco_%28Pandi%29_Island.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "pilgrimage": {
+    "file": "assets/images/pilgrimage.webp",
+    "title": "Pilgrimage Island, Hundred Island National Park.jpg",
+    "author": "Axa2456",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pilgrimage_Island,_Hundred_Island_National_Park.jpg",
+    "description": "Pilgrims from all over the country visited this Island to show their faith to Jesus Christ our Lord.",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Pilgrimage_Island%2C_Hundred_Island_National_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "christ": {
+    "file": "assets/images/christ.webp",
+    "title": "Christ the Savior at Hundred Island National Park.jpg",
+    "author": "Forondaforonda",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Christ_the_Savior_at_Hundred_Island_National_Park.jpg",
+    "description": "A 56-foot statue of Christ the Savior on top of Pilgrimage Island at Hundred Islands National Park in Alaminos, Pangasinan",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/6/67/Christ_the_Savior_at_Hundred_Island_National_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "marcos": {
+    "file": "assets/images/marcos.webp",
+    "title": "Hundred Islands, Alaminos, Pangasinan - 16.jpg",
+    "author": "BiancaBrazal",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hundred_Islands,_Alaminos,_Pangasinan_-_16.jpg",
+    "description": "Boat ride island hopping",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/4/41/Hundred_Islands%2C_Alaminos%2C_Pangasinan_-_16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "boats": {
+    "file": "assets/images/boats.webp",
+    "title": "Hundred Islands National Park Boat.jpg",
+    "author": "Sophia C.",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hundred_Islands_National_Park_Boat.jpg",
+    "description": "Boat at Hundred Islands",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Hundred_Islands_National_Park_Boat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "wharf": {
+    "file": "assets/images/wharf.webp",
+    "title": "Lucap Bay of Hundred Islands National Park.jpg",
+    "author": "Abrahamasto",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lucap_Bay_of_Hundred_Islands_National_Park.jpg",
+    "description": "Pristine wharf of Lucap Bay where sail boats anchored for a sunset moment overlooking the magnificent beauty of Hundred Islands National Park from afar.",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/9/93/Lucap_Bay_of_Hundred_Islands_National_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "heritage": {
+    "file": "assets/images/heritage.webp",
+    "title": "December 1982, Hundred Islands-2.jpg",
+    "author": "Szilas",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:December_1982,_Hundred_Islands-2.jpg",
+    "description": "Hundred Islands",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/f/f7/December_1982%2C_Hundred_Islands-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "seagrass": {
+    "file": "assets/images/seagrass.webp",
+    "title": "Hundred Islands, Alaminos, Pangasinan - 12.jpg",
+    "author": "BiancaBrazal",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hundred_Islands,_Alaminos,_Pangasinan_-_12.jpg",
+    "description": "Hundred Islands aquatic plants",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Hundred_Islands%2C_Alaminos%2C_Pangasinan_-_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "terns": {
+    "file": "assets/images/terns.webp",
+    "title": "Black naped Terns catching fish in Alaminos Pangasinan, Philippines.jpg",
+    "author": "Jerome Bilwag",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Black_naped_Terns_catching_fish_in_Alaminos_Pangasinan,_Philippines.jpg",
+    "description": "Hundred Island- Alaminos Pangasinan, Philippines",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Black_naped_Terns_catching_fish_in_Alaminos_Pangasinan%2C_Philippines.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "view": {
+    "file": "assets/images/view.webp",
+    "title": "The Hundred Islands National Park.jpg",
+    "author": "Mmlibranda",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Hundred_Islands_National_Park.jpg",
+    "description": "This is the first national park and a protected area located in Alaminos, Pangasinan, Philippines.",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/1/12/The_Hundred_Islands_National_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "shore": {
+    "file": "assets/images/shore.webp",
+    "title": "Hundred Islands, Alaminos, Pangasinan - 06.jpg",
+    "author": "BiancaBrazal",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hundred_Islands,_Alaminos,_Pangasinan_-_06.jpg",
+    "description": "Hundred Islands view from dock",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/9/99/Hundred_Islands%2C_Alaminos%2C_Pangasinan_-_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "beach": {
+    "file": "assets/images/beach.webp",
+    "title": "Hundred Islands, Alaminos, Pangasinan - 07.jpg",
+    "author": "BiancaBrazal",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hundred_Islands,_Alaminos,_Pangasinan_-_07.jpg",
+    "description": "Hundred Islands view",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Hundred_Islands%2C_Alaminos%2C_Pangasinan_-_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "water": {
+    "file": "assets/images/water.webp",
+    "title": "Hundred Islands, Alaminos, Pangasinan - 08.jpg",
+    "author": "BiancaBrazal",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hundred_Islands,_Alaminos,_Pangasinan_-_08.jpg",
+    "description": "Hundred Islands view",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Hundred_Islands%2C_Alaminos%2C_Pangasinan_-_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "hopping": {
+    "file": "assets/images/hopping.webp",
+    "title": "Hundred Islands, Alaminos, Pangasinan - 13.jpg",
+    "author": "BiancaBrazal",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hundred_Islands,_Alaminos,_Pangasinan_-_13.jpg",
+    "description": "Boat ride island hopping",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Hundred_Islands%2C_Alaminos%2C_Pangasinan_-_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "cove": {
+    "file": "assets/images/cove.webp",
+    "title": "Hundred Islands, Alaminos, Pangasinan - 15.jpg",
+    "author": "BiancaBrazal",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hundred_Islands,_Alaminos,_Pangasinan_-_15.jpg",
+    "description": "Boat ride island hopping",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/4/44/Hundred_Islands%2C_Alaminos%2C_Pangasinan_-_15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "landscape": {
+    "file": "assets/images/landscape.webp",
+    "title": "Hundred Islands National Park.jpg",
+    "author": "MARKOFRANCO",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hundred_Islands_National_Park.jpg",
+    "description": "The Hundred Islands National Park is situated in Alaminos City, Pangasinan. Also known as “Kapulo-puloan” or “Taytay-Bakes,” these little Islands are one of the most magnificent natural geological formations in the Philippines\nThe islands are dispersed along the Lingayen Gulf and have a total land area of 1,844 hectares or 18.44 square kilometers. There are 124 islands here but one gets submerged in water during high tide.",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Hundred_Islands_National_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  }
+}

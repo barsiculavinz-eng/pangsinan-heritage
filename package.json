@@ -1,0 +1,19 @@
+{
+  "name": "pangasinan-heritage",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start": "node scripts/serve.mjs",
+    "test": "node scripts/test.mjs"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@fontsource/cormorant-garamond": "^5.3.1",
+    "@fontsource/dm-sans": "^5.3.1",
+    "@playwright/test": "^1.58.0",
+    "leaflet": "^1.9.4",
+    "sharp": "^0.35.6"
+  }
+}
