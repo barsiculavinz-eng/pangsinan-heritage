@@ -1,0 +1,42 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build heritage website",
+            "type": "process",
+            "command": "node",
+            "args": ["scripts/build.mjs"],
+            "options": { "cwd": "${workspaceFolder}" },
+            "problemMatcher": []
+        },
+        {
+            "label": "Start heritage preview",
+            "type": "process",
+            "command": "node",
+            "args": ["scripts/serve.mjs"],
+            "options": {
+                "cwd": "${workspaceFolder}",
+                "env": { "PORT": "4173" }
+            },
+            "dependsOn": "Build heritage website",
+            "isBackground": true,
+            "problemMatcher": {
+                "owner": "heritage-preview",
+                "pattern": {
+                    "regexp": "^(.*):(\\d+):(\\d+): (.*)$",
+                    "file": 1,
+                    "line": 2,
+                    "column": 3,
+                    "message": 4
+                },
+                "background": {
+                    "activeOnStart": true,
+                    "beginsPattern": "^Starting heritage preview",
+                    "endsPattern": "^Local: http://127\\.0\\.0\\.1:4173$"
+                }
+            },
+            "presentation": { "reveal": "silent", "panel": "dedicated" },
+            "runOptions": { "instanceLimit": 1 }
+        }
+    ]
+}
